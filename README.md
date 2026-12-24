@@ -1,4 +1,4 @@
-# a2c-lunarlanderA2C on LunarLander-v3 (PyTorch)
+# A2C on LunarLander-v3 (PyTorch)
 
 Advantage Actor-Critic (A2C) agent that learns to land the spacecraft in Gymnasium's LunarLander-v3. Actor (policy) and critic (value function) are separate MLPs trained jointly with one loss and one optimizer. Everything is implemented in PyTorch; Gymnasium is used only to create the environment.
 
